@@ -1,0 +1,27 @@
+# Node / Bun
+node_modules/
+dist/
+.output/
+.wrangler/
+.cache/
+*.tsbuildinfo
+
+# C++ build artifacts
+cpp-backend/trieword-server
+cpp-backend/*.o
+cpp-backend/httplib.h
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
